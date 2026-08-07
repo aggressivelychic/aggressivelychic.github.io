@@ -1,0 +1,11 @@
+.DS_Store
+**/.DS_Store
+
+# Local source material and review exports are not part of the public site.
+Bundle-Photos/
+bundle-photos-classification.md
+output/
+review-screenshots/
+review-screenshots-full/
+review-screenshots-accessible-full/
+tmp/
